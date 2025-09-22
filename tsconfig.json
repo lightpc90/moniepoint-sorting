@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"jsx": "react-jsx",
+		"strict": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+
+		"allowJs": true, // ✅ allow importing .js files
+		"checkJs": false, // or true if you want TS to type-check JS
+		"outDir": "dist" // compiled output
+	},
+	"include": ["src/**/*"]
+	// "files": []
+	// "references": [
+	// 	{ "path": "./tsconfig.app.json" },
+	// 	{ "path": "./tsconfig.node.json" }
+	// ]
+}
